@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "repository": "jumpstartscaling/Erica",
+  "repository_id": 1273832138,
+  "revision": "2784ebb698c3442eeee694e7bd15f4ef285a24d1",
+  "scope": "Pinned repository source and inventory",
+  "owner": null,
+  "authority_state": "none",
+  "deployment_verified": false,
+  "atlas": [
+    {
+      "id": "op.1",
+      "kind": "operation",
+      "name": "Convert SQLite rows to dictionaries",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    },
+    {
+      "id": "asset",
+      "kind": "subsystem",
+      "name": "Assets and data",
+      "purpose": "The ledger classifies 18 paths under assets and data at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 18
+    },
+    {
+      "id": "cfg",
+      "kind": "subsystem",
+      "name": "Project and build definitions",
+      "purpose": "The ledger classifies 1 paths under project and build definitions at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 1
+    },
+    {
+      "id": "doc",
+      "kind": "subsystem",
+      "name": "Documentation",
+      "purpose": "The ledger classifies 15 paths under documentation at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 15
+    },
+    {
+      "id": "src",
+      "kind": "subsystem",
+      "name": "Implementation files",
+      "purpose": "The ledger classifies 10 paths under implementation files at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 10
+    },
+    {
+      "id": "test",
+      "kind": "subsystem",
+      "name": "Checks and examples",
+      "purpose": "The ledger classifies 1 paths under checks and examples at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 1
+    },
+    {
+      "id": "trace1",
+      "kind": "subsystem",
+      "name": "backend/db.py",
+      "purpose": "The conversion preserves column names while making SQLite rows available as dictionaries.",
+      "owner": "Pending review",
+      "entry": "backend/db.py",
+      "callers": "Caller identity unverified",
+      "dependencies": "Pinned source evidence",
+      "outputs": "See operation records",
+      "trace": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "path_count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e.tree",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Erica/tree/2784ebb698c3442eeee694e7bd15f4ef285a24d1",
+      "claim": "The checked tree contains 46 tracked paths."
+    },
+    {
+      "id": "e.commit",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Erica/commit/2784ebb698c3442eeee694e7bd15f4ef285a24d1",
+      "claim": "The pinned commit names tree 6f2fb8f9e5a03007699e289102f49256f6cabc87."
+    },
+    {
+      "id": "e.inventory",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Erica/tree/2784ebb698c3442eeee694e7bd15f4ef285a24d1",
+      "claim": "The coverage ledger groups all 46 tracked paths by subsystem at this revision."
+    },
+    {
+      "id": "e.1.code",
+      "kind": "source",
+      "repository": "jumpstartscaling/Erica",
+      "revision": "2784ebb698c3442eeee694e7bd15f4ef285a24d1",
+      "path": "backend/db.py",
+      "start_line": 61,
+      "end_line": 61,
+      "anchor": "out.append({k: r[k] for k in r.keys()})",
+      "url": "https://github.com/jumpstartscaling/Erica/blob/2784ebb698c3442eeee694e7bd15f4ef285a24d1/backend/db.py#L61-L61"
+    },
+    {
+      "id": "e.1.machine",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Erica/blob/2784ebb698c3442eeee694e7bd15f4ef285a24d1/backend/db.py#L57",
+      "claim": "The iterable converter checks for sqlite3.Row before copying its key and value pairs.",
+      "basis": "Pinned source or its documentation"
+    },
+    {
+      "id": "e.1.human",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/Erica/blob/2784ebb698c3442eeee694e7bd15f4ef285a24d1/backend/db.py#L60",
+      "claim": "The conversion preserves column names while making SQLite rows available as dictionaries.",
+      "basis": "Pinned source or its documentation"
+    }
+  ],
+  "relations": [
+    {
+      "id": "link.1",
+      "from": "trace1",
+      "to": "op.1",
+      "predicate": "CONTAINS",
+      "claim": "Convert SQLite rows to dictionaries",
+      "scope": "jumpstartscaling/Erica@2784ebb698c3442eeee694e7bd15f4ef285a24d1",
+      "limitation": "Pinned source only. Runtime unverified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "truth_class": "declared",
+      "authority_state": "none",
+      "harris_anchor_lane": "code-harris",
+      "source_revision": "2784ebb698c3442eeee694e7bd15f4ef285a24d1"
+    }
+  ],
+  "findings": [],
+  "boundaries": [
+    {
+      "source": "trace1",
+      "target": "Owner runtime or consuming service",
+      "contract": "The iterable converter checks for sqlite3.Row before copying its key and value pairs.",
+      "gap": "The source establishes a candidate operation. Its running consumer and revision have not been verified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    }
+  ],
+  "lineage": []
+}
